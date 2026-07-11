@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Chat App</title>
+        <meta name="description" content="A beautiful real-time chat application" />
+       
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+        
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="chat-wrapper">
+      
+            <div class="chat-header">
+                <div class="header-avatar">
+                    <span class="avatar-letter">C</span>
+                    <span class="online-dot"></span>
+                </div>
+                <div class="header-info">
+                    <h1 class="header-name">Chat Room</h1>
+                    <span class="header-status">Online</span>
+                </div>
+            </div>
+
+         
+            <div id="chat-box"></div>
+
+           
+            <div id="input-box">
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Type a message..."
+                    autocomplete="off"
+                />
+                <button id="send-button" title="Send message">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- script includes  -->
+        <script src="index.js"></script>
+    </body>
+</html>
